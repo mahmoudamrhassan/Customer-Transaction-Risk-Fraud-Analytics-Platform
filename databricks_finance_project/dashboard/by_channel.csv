@@ -1,0 +1,6 @@
+channel,txn_count,total_amount
+ATM,35936,7844154.13
+Branch,35886,7847464.84
+Mobile App,36032,7815048.26
+POS,36040,7907796.78
+Web,35482,7666933.92

@@ -1,0 +1,7 @@
+transaction_type,txn_count,total_amount
+ATM Withdrawal,29969,6573229.24
+Card Purchase,29770,6439061.39
+Deposit,30004,6553271.65
+Payment,29936,6579781.93
+Transfer,29859,6435448.07
+Withdrawal,29838,6500605.65

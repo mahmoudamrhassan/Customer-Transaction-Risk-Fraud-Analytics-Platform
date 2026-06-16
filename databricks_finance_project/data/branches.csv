@@ -1,0 +1,21 @@
+branch_id,branch_name,city,country,region
+BR001,Alexandria Branch 1,Cairo,UK,EU
+BR002,Dubai Branch 2,Dubai,AE,NA
+BR003,Alexandria Branch 3,New York,EG,NA
+BR004,Amman Branch 4,Cairo,EG,MENA
+BR005,Dubai Branch 5,Dubai,JO,NA
+BR006,Cairo Branch 6,New York,AE,NA
+BR007,New York Branch 7,Amman,AE,EU
+BR008,Riyadh Branch 8,Cairo,US,MENA
+BR009,Amman Branch 9,Doha,SA,MENA
+BR010,Dubai Branch 10,Doha,EG,MENA
+BR011,Amman Branch 11,Alexandria,SA,EU
+BR012,Riyadh Branch 12,Cairo,UK,EU
+BR013,New York Branch 13,Alexandria,QA,MENA
+BR014,New York Branch 14,Riyadh,US,NA
+BR015,Doha Branch 15,Dubai,UK,MENA
+BR016,Cairo Branch 16,Dubai,US,EU
+BR017,Alexandria Branch 17,Dubai,US,MENA
+BR018,Amman Branch 18,Riyadh,QA,NA
+BR019,Doha Branch 19,Giza,SA,EU
+BR020,Dubai Branch 20,Riyadh,UK,NA

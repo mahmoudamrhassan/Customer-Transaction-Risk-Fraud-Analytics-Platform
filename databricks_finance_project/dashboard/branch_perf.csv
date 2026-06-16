@@ -1,0 +1,11 @@
+branch_name,country,txn_count,total_amount,fraud_count
+Doha Branch 15,UK,11027,2445654.6,63
+New York Branch 13,QA,10287,2196561.47,48
+Amman Branch 18,QA,10012,2172968.31,54
+Dubai Branch 20,UK,9679,2138518.57,54
+Dubai Branch 10,EG,9707,2066982.97,42
+Dubai Branch 5,JO,9516,2049772.42,47
+Amman Branch 4,EG,9202,2033619.8,48
+Cairo Branch 16,US,9322,2015221.31,40
+Alexandria Branch 17,US,9281,2009903.35,59
+Doha Branch 19,SA,9178,1996097.04,49
